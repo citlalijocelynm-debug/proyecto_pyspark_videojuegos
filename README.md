@@ -4,3 +4,6 @@ Procesamiento distribuido con Apache Spark (RDD, DataFrames, Joins, Window Funct
 
 ## Notas adicionales
 - Validación de resultados del sistema de recomendación y pruebas de ejecución en PySpark.
+
+## Presentación
+- [Descargar presentación final (PDF)](./presentacion_final.pdf)
